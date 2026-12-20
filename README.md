@@ -1,19 +1,19 @@
-# Signal Atlas 4.3 — GitHub-Entwurf
+# Signal Atlas
 
-This folder packages the current single-file Signal Atlas build for review before any GitHub publication.
+A single-file browser market dashboard and paper-trading project.
 
 ## Run locally
 
-Open `index.html` in a browser. The app is a market dashboard and paper-trading project. Project notes do not document a connection to a brokerage or real-money order execution.
+Open `index.html` in a browser.
 
-## API credentials
+## Market data and credentials
 
-Do not put a Finnhub API key or other secret in the repository. Enter credentials only in the app's local interface when needed.
+Live market data may require a Finnhub API token entered through the app's local interface. Never hard-code or commit API tokens or other secrets.
+
+## Scope
+
+This repository contains a simulated portfolio workflow. It does not include a brokerage connection or real-money order execution.
 
 ## License
 
-No license is included yet. Public visibility alone does not grant permission to reuse, modify, or redistribute this code. Choose a license before describing the repository as open source.
-
-## Review status
-
-This is a local review draft. It has not been uploaded to GitHub.
+MIT. See [LICENSE](LICENSE).
